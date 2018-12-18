@@ -20,6 +20,7 @@ Kmeans---
 https://blog.cambridgespark.com/how-to-determine-the-optimal-number-of-clusters-for-k-means-clustering-14f27070048f
 
 K-Modes
+
 K-Medioid
 
 
