@@ -12,6 +12,8 @@ Take the square root of (x2-x1)^2 + (y2-y1)^2.
 Well Separated
 Well  cohesive
 
+Z-Score-- Observation - mean of column / SD
+
 
 
 
