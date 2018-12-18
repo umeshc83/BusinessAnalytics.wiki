@@ -5,10 +5,11 @@ Independent variable --Continuous
 
 With the help of IDV find DV
 
-
 Coefficient-
+
 Magnitude 
 Direction.
+
 Driver analysis for Dependent Variable---
 
 
