@@ -14,7 +14,13 @@ Z-Score-- Observation - mean of column / SD
 
 Scaling is mandatory,weighing is optional.
 
-Optimal--- Withinss ----No of clusters
+Optimal--- Within ss ----No of clusters
+
+Kmeans---
+https://blog.cambridgespark.com/how-to-determine-the-optimal-number-of-clusters-for-k-means-clustering-14f27070048f
+
+K-Modes
+K-Medioid
 
 
 
