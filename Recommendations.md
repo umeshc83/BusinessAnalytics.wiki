@@ -1,1 +1,3 @@
-Hi
+Association rules.
+collaborative filtering
+
